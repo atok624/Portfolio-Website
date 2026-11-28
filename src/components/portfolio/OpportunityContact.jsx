@@ -48,13 +48,13 @@ const OpportunityContact = () => {
       <div className="section contact-layout">
         <div className="contact-intro">
           <p className="eyebrow">Let’s talk</p><h2 id="contact-title">What are you<br />working on?</h2>
-          <p>I’m available for a full-time role, a freelance project or a startup collaboration. If you have an idea in AI/ML, I’d be glad to explore it with you too.</p>
+          <p>I’m open to full-time engineering roles, freelance product work and thoughtful startup collaborations—including ideas that apply AI or machine learning.</p>
           <a className="contact-email" href="mailto:atok948@gmail.com">atok948@gmail.com <FiArrowUpRight aria-hidden="true" /></a>
-          <p className="contact-location">Accra, Ghana · GMT / UTC+0</p>
+          <p className="contact-location">Accra, Ghana · GMT / UTC+0 · Replies within 1–2 working days</p>
           <div className="social-links"><a href="https://github.com/atok624" target="_blank" rel="noreferrer"><BsGithub aria-hidden="true" /> GitHub<span className="sr-only"> (opens in a new tab)</span></a><a href="https://www.linkedin.com/in/nicholas-amissah/" target="_blank" rel="noreferrer"><BsLinkedin aria-hidden="true" /> LinkedIn<span className="sr-only"> (opens in a new tab)</span></a></div>
         </div>
         <form className="contact-form" action="https://formsubmit.co/atok948@gmail.com" method="POST" onSubmit={sendMessage} aria-busy={status === 'sending'}>
-          <div className="form-heading"><h3>Send me a note</h3><span>All fields required unless marked optional</span></div>
+          <div className="form-heading"><h3>Start a conversation</h3><span>Required fields are marked; optional project details can be expanded below.</span></div>
           <fieldset disabled={status === 'sending'}>
             <label htmlFor="contact-name">Name<input id="contact-name" type="text" name="name" autoComplete="name" placeholder="Your name" maxLength="120" required /></label>
             <label htmlFor="contact-email">Email<input id="contact-email" type="email" name="email" autoComplete="email" inputMode="email" placeholder="you@example.com" maxLength="254" required /></label>

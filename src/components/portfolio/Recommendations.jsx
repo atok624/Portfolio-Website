@@ -87,7 +87,7 @@ const Recommendations = () => {
 
   return (
     <section className="section testimonial-section" id="recommendations" aria-labelledby="recommendations-title">
-      <div className="section-heading testimonial-heading"><p className="eyebrow">Working together</p><h2 id="recommendations-title">What collaborators say.</h2><p>From developers I’ve built and pair-programmed with.</p></div>
+      <div className="section-heading testimonial-heading"><p className="eyebrow">Working together</p><h2 id="recommendations-title">Trusted by fellow builders.</h2><p>Feedback from developers I’ve built, tested and pair-programmed with.</p></div>
       <div ref={carouselRef} className="testimonial-carousel" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} onFocusCapture={() => { setFocusWithin(true); setExplicitPlay(false); }} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) { setFocusWithin(false); setExplicitPlay(false); } }}>
         <div ref={trackRef} className="testimonial-track" tabIndex={count > 1 ? 0 : undefined} onKeyDown={handleKeys} onScroll={updatePosition} onPointerDown={() => { setPlaying(false); setExplicitPlay(false); }} role="region" aria-roledescription="carousel" aria-label="Collaborator feedback. Use left and right arrow keys to browse.">
           {recommendations.map((item, index) => (

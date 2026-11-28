@@ -11,7 +11,7 @@ const SelectedWork = () => (
     </div>
     <div className="project-list">
       {projects.map(project => (
-        <article className="project-card" key={project.slug}>
+        <article className={'project-card' + (project.slug === 'studybuddy' ? ' project-card-featured' : '')} key={project.slug}>
           <Link className="project-image-wrap" to={'/work/' + project.slug} aria-label={'Read about ' + project.title}>
             <img src={project.image} alt={project.imageAlt} width="1365" height="768" loading="lazy" decoding="async" />
           </Link>
