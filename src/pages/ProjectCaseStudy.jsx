@@ -36,7 +36,7 @@ const ProjectCaseStudy = () => {
               <section><h2>What I’d improve next</h2><p>{project.nextStep}</p></section>
             </div>
           </div>
-          <Link className="next-project" to={'/work/' + nextProject.slug}><span>Next project<strong>{nextProject.title}</strong></span><FiArrowRight aria-hidden="true" /></Link>
+          <Link className="next-project" to={'/work/' + nextProject.slug} aria-label={'Next project: ' + nextProject.title}><span>Next project<strong>{nextProject.title}</strong></span><FiArrowRight aria-hidden="true" /></Link>
         </>}
       </main>
       <PortfolioFooter />

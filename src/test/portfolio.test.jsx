@@ -1,11 +1,13 @@
 import React from 'react';
 import { cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { MemoryRouter } from 'react-router-dom';
+import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, describe, expect, it } from 'vitest';
 import PortfolioHeader from '../components/portfolio/PortfolioHeader';
 import SelectedWork from '../components/portfolio/SelectedWork';
 import OpportunityContact from '../components/portfolio/OpportunityContact';
+import ProjectCaseStudy from '../pages/ProjectCaseStudy';
+import ThankYou from '../pages/ThankYou';
 import { setTheme } from '../theme';
 
 afterEach(() => {
@@ -44,5 +46,40 @@ describe('portfolio essentials', () => {
     expect(screen.getByRole('textbox', { name: 'Name' })).toBeRequired();
     expect(screen.getByRole('textbox', { name: 'Email' })).toBeRequired();
     expect(screen.getByRole('textbox', { name: 'Message' })).toBeRequired();
+  });
+
+  it('renders a valid project case study and its next project', () => {
+    render(
+      <MemoryRouter initialEntries={['/work/studybuddy']}>
+        <Routes>
+          <Route path="/work/:slug" element={<ProjectCaseStudy />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    expect(screen.getByRole('heading', { name: 'StudyBuddy', level: 1 })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'The problem' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Next project: Purpool' })).toBeInTheDocument();
+  });
+
+  it('renders the invalid-project state', () => {
+    render(
+      <MemoryRouter initialEntries={['/work/not-a-project']}>
+        <Routes>
+          <Route path="/work/:slug" element={<ProjectCaseStudy />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    expect(screen.getByRole('heading', { name: 'Project not found.' })).toBeInTheDocument();
+  });
+
+  it('renders the thank-you fallback when no submission state exists', () => {
+    render(
+      <MemoryRouter initialEntries={['/thanks']}>
+        <Routes>
+          <Route path="/thanks" element={<ThankYou />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    expect(screen.getByRole('heading', { name: 'Let’s stay in touch.' })).toBeInTheDocument();
   });
 });
