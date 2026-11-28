@@ -17,7 +17,7 @@ export const projects = [
   },
   {
     slug: 'purpool', title: 'Purpool', type: 'Real-time messaging',
-    status: 'Source available', statusTone: 'source', role: 'Frontend contributor · team of 6',
+    status: 'Source available', statusTone: 'source', role: 'Authentication & UI contributor · team of 6',
     image: '/assets/purpool.png', imageAlt: 'Purpool messaging interface with a conversation list and active chat',
     description: 'Live team conversations and media sharing, with authentication and state managed in real time.',
     contribution: 'Worked on the login and signup interfaces and Firebase deployment within a six-person team.',
@@ -36,7 +36,7 @@ export const projects = [
   },
   {
     slug: 'book-my-room', title: 'Book My Room', type: 'Room reservations',
-    status: 'Live demo', statusTone: 'live', role: 'Frontend contributor · team of 3',
+    status: 'Live demo', statusTone: 'live', role: 'Reservations & testing contributor · team of 3',
     image: '/assets/book-my-room.png', imageAlt: 'Book My Room interface with room navigation and account sign-in',
     description: 'A React and Rails application for browsing rooms and managing reservations with a tested frontend.',
     contribution: 'Updated the reservation interface and wrote component tests for room listings, room details, reservations and navigation.',
