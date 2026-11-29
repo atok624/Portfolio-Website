@@ -88,7 +88,7 @@ const PortfolioHeader = () => {
           <nav className="site-nav" aria-label="Main navigation">{navLinks()}{resume}</nav>
           <div className="header-actions">
             <button className="theme-toggle" type="button" aria-label={'Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' mode'} title={'Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' mode'} onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? <FiSun aria-hidden="true" /> : <FiMoon aria-hidden="true" />}</button>
-            <button ref={menuButtonRef} className="menu-button" type="button" aria-label="Open navigation" aria-haspopup="dialog" aria-controls="mobile-navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}><BsList aria-hidden="true" /></button>
+            <button ref={menuButtonRef} className="menu-button" type="button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-haspopup="dialog" aria-controls="mobile-navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}><BsList aria-hidden="true" /></button>
           </div>
         </div>
       </header>

@@ -6,7 +6,7 @@ const Hero = () => (
     <div className="hero-copy">
       <p className="eyebrow">Nicholas Amissah · Full-stack developer</p>
       <h1 id="hero-title">Useful software.<br /><em>Thoughtfully built.</em></h1>
-      <p className="hero-intro">I build web applications with React and Rails. Now studying AI/ML at the University of Ghana, I’m exploring how machine learning can make those products more useful.</p>
+      <p className="hero-intro">I turn complex workflows into practical React and Rails applications, with a growing focus on applying AI and machine learning to useful products.</p>
       <div className="hero-actions">
         <a className="button button-primary" href="#work">Explore my work <FiArrowRight aria-hidden="true" /></a>
         <a className="button button-secondary" href="#contact">Let’s talk</a>
