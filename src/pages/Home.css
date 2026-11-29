@@ -76,8 +76,8 @@ p+p { margin-top:16px; }
 .availability { display:flex; align-items:flex-start; gap:10px; max-width:520px; margin-top:24px; color:var(--muted); font-size:13px; line-height:1.75; }
 .status-dot { width:7px; height:7px; flex:0 0 auto; margin-top:8px; border-radius:50%; background:var(--green); }
 .hero-visual { width:100%; max-width:360px; justify-self:end; }
-.portrait-frame { aspect-ratio:4/5; overflow:hidden; background:var(--surface); border:1px solid var(--line); border-radius:10px; }
-.portrait-frame img { width:100%; height:100%; object-fit:cover; object-position:center; }
+.portrait-frame { aspect-ratio:1; overflow:hidden; background:transparent; border:0; }
+.portrait-frame img { width:100%; height:100%; object-fit:contain; object-position:center bottom; }
 .hero-visual figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding-top:14px; color:var(--muted); font-size:12px; }
 .work-section,.about-section,.testimonial-section { padding-block:88px; border-top:1px solid var(--line); }
 .section-heading { margin-bottom:36px; }

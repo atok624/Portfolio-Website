@@ -14,7 +14,7 @@ const Hero = () => (
       <p className="availability"><span className="status-dot" aria-hidden="true" />Open to full-time roles, freelance projects and startup collaborations.</p>
     </div>
     <figure className="hero-visual">
-      <div className="portrait-frame"><img src="/assets/nicholas.jpg" alt="Nicholas Amissah" width="640" height="800" fetchpriority="high" /></div>
+      <div className="portrait-frame"><img src="/assets/nicholas-transparent.png" alt="Nicholas Amissah" width="1254" height="1254" fetchpriority="high" /></div>
       <figcaption>Based in Accra, Ghana <span>GMT / UTC+0</span></figcaption>
     </figure>
   </section>

@@ -1,0 +1,8 @@
+{
+  "mode": "built-in image_gen",
+  "use_case": "background-extraction",
+  "source": "public/assets/nicholas.jpg",
+  "output": "public/assets/nicholas-transparent.png",
+  "transparent_background": true,
+  "prompt": "Use case: background-extraction. Edit target: the supplied existing portrait photo of Nicholas for his website hero. Remove ONLY the plain off-white wall/background, replacing it with genuine alpha transparency. Preserve the existing person exactly: same face, expression, skin tone, eyes, hair, beard, posture, navy button-up shirt with the small white star pattern, lighting, and photographic detail. Do not beautify, restyle, retouch, redraw, change clothing, or invent additional body parts. Preserve the original square composition and the original bottom crop of the torso. Keep all visible hair and shoulder outlines with clean natural antialiased edges and no white halo. No background colour, no checkerboard pixels, no frame, no text, no artificial shadows. Output a transparent PNG cutout suitable for both light and dark website backgrounds."
+}
