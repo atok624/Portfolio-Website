@@ -69,14 +69,14 @@ p+p { margin-top:16px; }
 .mobile-menu .active { color:var(--green); }
 .mobile-menu .nav-resume { align-self:start; margin-top:24px; font-size:15px; }
 .mobile-menu-note { margin-top:40px; color:var(--muted); font-size:13px; line-height:1.8; }
-.hero { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr); align-items:center; gap:clamp(40px,6vw,96px); padding-block:72px 88px; }
+.hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); align-items:center; gap:clamp(32px,4vw,64px); padding-block:72px 88px; }
 .hero h1 { font-size:var(--type-display); line-height:1.12; letter-spacing:-.04em; }
 .hero h1 em { color:var(--green); font-style:normal; }
 .hero-intro { max-width:58ch; margin-top:28px; color:var(--copy); font-size:18px; line-height:1.75; text-wrap:pretty; }
 .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
 .availability { display:flex; align-items:flex-start; gap:10px; max-width:520px; margin-top:24px; color:var(--muted); font-size:13px; line-height:1.75; }
 .status-dot { width:7px; height:7px; flex:0 0 auto; margin-top:8px; border-radius:50%; background:var(--green); }
-.hero-visual { width:100%; max-width:360px; justify-self:end; }
+.hero-visual { width:100%; max-width:440px; justify-self:end; }
 .portrait-frame { aspect-ratio:1; overflow:hidden; background:transparent; border:0; }
 .portrait-frame img { width:100%; height:100%; object-fit:contain; object-position:center bottom; }
 .hero-visual figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding-top:14px; color:var(--muted); font-size:12px; }
@@ -274,7 +274,7 @@ p+p { margin-top:16px; }
   .hero-actions { gap:10px; margin-top:24px; }
   .hero-actions .button { padding-inline:16px; }
   .availability { margin-top:20px; }
-  .hero-visual { max-width:300px; justify-self:center; }
+  .hero-visual { max-width:360px; justify-self:center; }
   .hero-visual figcaption { font-size:11px; }
   .work-section,.about-section,.testimonial-section { padding-block:56px; }
   .split-heading { grid-template-columns:1fr; gap:20px; }
