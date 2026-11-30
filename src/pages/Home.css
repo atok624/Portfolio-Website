@@ -69,10 +69,10 @@ p+p { margin-top:16px; }
 .mobile-menu .active { color:var(--green); }
 .mobile-menu .nav-resume { align-self:start; margin-top:24px; font-size:15px; }
 .mobile-menu-note { margin-top:40px; color:var(--muted); font-size:13px; line-height:1.8; }
-.hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); align-items:center; gap:clamp(32px,4vw,64px); padding-block:72px 88px; }
+.hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); align-items:center; gap:clamp(32px,4vw,64px); padding-block:30px 88px; }
 .hero h1 { font-size:var(--type-display); line-height:1.12; letter-spacing:-.04em; }
 .hero h1 em { color:var(--green); font-style:normal; }
-.hero-intro { max-width:58ch; margin-top:28px; color:var(--copy); font-size:18px; line-height:1.75; text-wrap:pretty; }
+.hero-intro { max-width:58ch; margin-top:28px; color:var(--copy); font-size:15px; line-height:1.75; text-wrap:pretty; }
 .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
 .availability { display:flex; align-items:flex-start; gap:10px; max-width:520px; margin-top:24px; color:var(--muted); font-size:13px; line-height:1.75; }
 .status-dot { width:7px; height:7px; flex:0 0 auto; margin-top:8px; border-radius:50%; background:var(--green); }
@@ -249,7 +249,7 @@ p+p { margin-top:16px; }
 @media (max-width:960px) {
   .site-nav { display:none; }
   .menu-button { display:grid; }
-  .hero { grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr); padding-block:56px 64px; }
+  .hero { grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr); padding-block:40px 64px; }
   .hero h1 { font-size:clamp(2.25rem,4.6vw,3.25rem); }
   .hero-intro { font-size:16px; }
   .project-list { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
@@ -266,7 +266,7 @@ p+p { margin-top:16px; }
   .brand { font-size:13px; gap:9px; }
   .brand-mark { width:32px; height:32px; }
   .header-actions { gap:6px; }
-  .hero { grid-template-columns:1fr; gap:32px; padding-block:40px 56px; }
+  .hero { grid-template-columns:1fr; gap:32px; padding-block:24px 56px; }
   h2 { font-size:clamp(1.875rem,7vw,2.5rem); line-height:1.25; letter-spacing:-.025em; }
   .hero h1 { max-width:600px; font-size:clamp(2rem,8.8vw,3rem); line-height:1.16; letter-spacing:-.035em; }
   .hero .eyebrow { max-width:350px; font-size:12px; line-height:1.8; margin-bottom:18px; }

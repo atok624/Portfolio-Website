@@ -11,11 +11,10 @@ const Recommendations = () => {
   const [playing, setPlaying] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   const [inView, setInView] = useState(false);
   const [pageVisible, setPageVisible] = useState(() => !document.hidden);
-  const [hovered, setHovered] = useState(false);
   const [focusWithin, setFocusWithin] = useState(false);
   const [explicitPlay, setExplicitPlay] = useState(false);
   const count = recommendations.length;
-  const rotating = count > 1 && playing && !reducedMotion && inView && pageVisible && !hovered && (!focusWithin || explicitPlay);
+  const rotating = count > 1 && playing && !reducedMotion && inView && pageVisible && (!focusWithin || explicitPlay);
 
   useEffect(() => {
     const media = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -56,7 +55,6 @@ const Recommendations = () => {
   }, [count]);
 
   const moveTo = index => {
-    setPlaying(false);
     setExplicitPlay(false);
     const track = trackRef.current;
     if (!track) return;
@@ -82,14 +80,18 @@ const Recommendations = () => {
     setExplicitPlay(!playing);
     setPlaying(value => !value);
   };
+  const handleFocus = event => {
+    setFocusWithin(event.target.matches(':focus-visible'));
+    setExplicitPlay(false);
+  };
 
   if (!count) return null;
 
   return (
     <section className="section testimonial-section" id="recommendations" aria-labelledby="recommendations-title">
       <div className="section-heading testimonial-heading"><p className="eyebrow">Working together</p><h2 id="recommendations-title">Trusted by fellow builders.</h2><p>Feedback from developers I’ve built, tested and pair-programmed with.</p></div>
-      <div ref={carouselRef} className="testimonial-carousel" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} onFocusCapture={() => { setFocusWithin(true); setExplicitPlay(false); }} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) { setFocusWithin(false); setExplicitPlay(false); } }}>
-        <div ref={trackRef} className="testimonial-track" tabIndex={count > 1 ? 0 : undefined} onKeyDown={handleKeys} onScroll={updatePosition} onPointerDown={() => { setPlaying(false); setExplicitPlay(false); }} role="region" aria-roledescription="carousel" aria-label="Collaborator feedback. Use left and right arrow keys to browse.">
+      <div ref={carouselRef} className="testimonial-carousel" onFocusCapture={handleFocus} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) { setFocusWithin(false); setExplicitPlay(false); } }}>
+        <div ref={trackRef} className="testimonial-track" tabIndex={count > 1 ? 0 : undefined} onKeyDown={handleKeys} onScroll={updatePosition} role="region" aria-roledescription="carousel" aria-label="Collaborator feedback. Use left and right arrow keys to browse.">
           {recommendations.map((item, index) => (
             <figure className="testimonial-slide" key={item.id} role="group" aria-roledescription="slide" aria-label={(index + 1) + ' of ' + count} aria-hidden={index !== activeIndex}>
               <FiMessageSquare className="testimonial-mark" aria-hidden="true" />

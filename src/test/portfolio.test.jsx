@@ -4,6 +4,7 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, describe, expect, it } from 'vitest';
 import PortfolioHeader from '../components/portfolio/PortfolioHeader';
+import Recommendations from '../components/portfolio/Recommendations';
 import SelectedWork from '../components/portfolio/SelectedWork';
 import OpportunityContact from '../components/portfolio/OpportunityContact';
 import ProjectCaseStudy from '../pages/ProjectCaseStudy';
@@ -42,6 +43,15 @@ describe('portfolio essentials', () => {
 
     await user.click(screen.getByRole('button', { name: 'Open navigation' }));
     expect(screen.getByRole('dialog', { name: 'Navigation' })).toBeInTheDocument();
+  });
+
+  it('keeps autoplay enabled after manually selecting a recommendation', async () => {
+    const user = userEvent.setup();
+    render(<Recommendations />);
+
+    await user.click(screen.getByRole('button', { name: 'Next recommendation' }));
+
+    expect(screen.getByRole('button', { name: 'Pause automatic feedback rotation' })).toBeInTheDocument();
   });
 
   it('changes the saved and active theme', async () => {
