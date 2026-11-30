@@ -9,7 +9,7 @@ const Hero = () => (
       <p className="hero-intro">I turn complex workflows into practical React and Rails applications, with a growing focus on applying AI and machine learning to useful products.</p>
       <div className="hero-actions">
         <a className="button button-primary" href="#work">Explore my work <FiArrowRight aria-hidden="true" /></a>
-        <a className="button button-secondary" href="/assets/Nicholas_Amissah_CV.pdf" target="_blank" rel="noreferrer">Download résumé <FiDownload aria-hidden="true" /><span className="sr-only"> (PDF, opens in a new tab)</span></a>
+        <a className="button button-secondary" href="/assets/Nicholas_Amissah_CV.pdf" download="Nicholas_Amissah_CV.pdf">Download résumé <FiDownload aria-hidden="true" /><span className="sr-only"> (PDF file downloads)</span></a>
       </div>
       <p className="availability"><span className="status-dot" aria-hidden="true" />Open to full-time roles, freelance projects and startup collaborations.</p>
     </div>

@@ -54,11 +54,11 @@ const OpportunityContact = () => {
           <div className="social-links"><a href="https://github.com/atok624" target="_blank" rel="noreferrer"><BsGithub aria-hidden="true" /> GitHub<span className="sr-only"> (opens in a new tab)</span></a><a href="https://www.linkedin.com/in/nicholas-amissah/" target="_blank" rel="noreferrer"><BsLinkedin aria-hidden="true" /> LinkedIn<span className="sr-only"> (opens in a new tab)</span></a></div>
         </div>
         <form className="contact-form" action="https://formsubmit.co/atok948@gmail.com" method="POST" onSubmit={sendMessage} aria-busy={status === 'sending'}>
-          <div className="form-heading"><h3>Start a conversation</h3><span>Required fields are marked; optional project details can be expanded below.</span></div>
+          <div className="form-heading"><h3>Start a conversation</h3><span>Fields marked <span aria-hidden="true">*</span> are required; optional project details can be expanded below.</span></div>
           <fieldset disabled={status === 'sending'}>
-            <label htmlFor="contact-name">Name<input id="contact-name" type="text" name="name" autoComplete="name" placeholder="Your name" maxLength="120" required /></label>
-            <label htmlFor="contact-email">Email<input id="contact-email" type="email" name="email" autoComplete="email" inputMode="email" placeholder="you@example.com" maxLength="254" required /></label>
-            <label htmlFor="contact-message">Message<textarea id="contact-message" name="message" rows="4" placeholder="A little about the role, project or idea…" maxLength="10000" required /></label>
+            <label htmlFor="contact-name">Name <span className="required-marker" aria-hidden="true">*</span><input id="contact-name" type="text" name="name" autoComplete="name" placeholder="Your name" maxLength="120" required /></label>
+            <label htmlFor="contact-email">Email <span className="required-marker" aria-hidden="true">*</span><input id="contact-email" type="email" name="email" autoComplete="email" inputMode="email" placeholder="you@example.com" maxLength="254" required /></label>
+            <label htmlFor="contact-message">Message <span className="required-marker" aria-hidden="true">*</span><textarea id="contact-message" name="message" rows="4" placeholder="A little about the role, project or idea…" maxLength="10000" required /></label>
             <details className="form-extra"><summary>Add project details <span>(optional)</span></summary>
               <label htmlFor="contact-organization">Organization <span>(optional)</span><input id="contact-organization" type="text" name="organization" autoComplete="organization" maxLength="160" /></label>
               <label htmlFor="contact-opportunity">Opportunity <span>(optional)</span><select id="contact-opportunity" name="opportunity" defaultValue=""><option value="">Choose if relevant</option>{opportunityTypes.map(type => <option key={type}>{type}</option>)}</select></label>

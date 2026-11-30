@@ -69,6 +69,7 @@ describe('portfolio essentials', () => {
     expect(screen.getByRole('textbox', { name: 'Name' })).toBeRequired();
     expect(screen.getByRole('textbox', { name: 'Email' })).toBeRequired();
     expect(screen.getByRole('textbox', { name: 'Message' })).toBeRequired();
+    expect(screen.getAllByText('*')).toHaveLength(4);
   });
 
   it('renders a valid project case study and its next project', () => {
