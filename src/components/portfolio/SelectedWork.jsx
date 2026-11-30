@@ -1,16 +1,25 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FiArrowRight, FiArrowUpRight } from 'react-icons/fi';
 import { projects } from './data';
 
-const SelectedWork = () => (
-  <section className="section work-section" id="work" aria-labelledby="work-title">
-    <div className="section-heading split-heading">
-      <div><p className="eyebrow">Selected work</p><h2 id="work-title">The work, and my part in it.</h2></div>
-      <p>Independent builds and team projects, with a closer look at the implementation.</p>
-    </div>
-    <div className="project-list">
-      {projects.map(project => (
+const SelectedWork = () => {
+  const [filter, setFilter] = useState('All');
+  const visibleProjects = filter === 'All' ? projects : projects.filter(project => project.category === filter);
+
+  return (
+    <section className="section work-section" id="work" aria-labelledby="work-title">
+      <div className="section-heading split-heading">
+        <div><p className="eyebrow">Selected work</p><h2 id="work-title">The work, and my part in it.</h2></div>
+        <p>Independent builds and team projects, with a closer look at the implementation.</p>
+      </div>
+      <div className="project-filters" role="group" aria-label="Filter projects">
+        {['All', 'Independent', 'Team'].map(option => (
+          <button key={option} type="button" className={filter === option ? 'is-active' : ''} aria-pressed={filter === option} onClick={() => setFilter(option)}>{option}</button>
+        ))}
+      </div>
+      <div className="project-list">
+        {visibleProjects.map(project => (
         <article className={'project-card' + (project.slug === 'studybuddy' ? ' project-card-featured' : '')} key={project.slug}>
           <Link className="project-image-wrap" to={'/work/' + project.slug} aria-label={'Read about ' + project.title}>
             <img src={project.image} alt={project.imageAlt} width="1365" height="768" loading="lazy" decoding="async" />
@@ -28,8 +37,9 @@ const SelectedWork = () => (
             </div>
           </div>
         </article>
-      ))}
-    </div>
-  </section>
-);
+        ))}
+      </div>
+    </section>
+  );
+};
 export default SelectedWork;

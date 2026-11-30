@@ -23,6 +23,19 @@ describe('portfolio essentials', () => {
     expect(screen.getAllByRole('link', { name: /Case study/i })).toHaveLength(3);
   });
 
+  it('filters projects by independent and team work', async () => {
+    const user = userEvent.setup();
+    render(<MemoryRouter><SelectedWork /></MemoryRouter>);
+
+    await user.click(screen.getByRole('button', { name: 'Independent' }));
+    expect(screen.getByRole('heading', { name: 'StudyBuddy' })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Purpool' })).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'Team' }));
+    expect(screen.getByRole('heading', { name: 'Purpool' })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'StudyBuddy' })).not.toBeInTheDocument();
+  });
+
   it('renders and opens the mobile navigation', async () => {
     const user = userEvent.setup();
     render(<MemoryRouter><PortfolioHeader /></MemoryRouter>);

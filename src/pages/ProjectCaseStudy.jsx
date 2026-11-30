@@ -4,15 +4,28 @@ import { FiArrowLeft, FiArrowRight, FiArrowUpRight } from 'react-icons/fi';
 import PortfolioHeader from '../components/portfolio/PortfolioHeader';
 import PortfolioFooter from '../components/portfolio/PortfolioFooter';
 import { projects } from '../components/portfolio/data';
+import { setPageMetadata } from '../seo';
 
 const ProjectCaseStudy = () => {
   const { slug } = useParams();
   const project = projects.find(item => item.slug === slug);
   const nextProject = project && projects[(projects.indexOf(project) + 1) % projects.length];
   useEffect(() => {
-    document.title = project ? project.title + ' — Nicholas Amissah' : 'Project not found — Nicholas Amissah';
-    return () => { document.title = 'Nicholas Amissah — Full-stack Developer & AI/ML Student'; };
-  }, [project]);
+    if (project) {
+      setPageMetadata({
+        title: project.title + ' — Nicholas Amissah',
+        description: project.description,
+        path: '/work/' + project.slug,
+        image: project.image,
+      });
+    } else {
+      setPageMetadata({
+        title: 'Project not found — Nicholas Amissah',
+        description: 'The requested project could not be found.',
+        path: '/work/' + slug,
+      });
+    }
+  }, [project, slug]);
   return (
     <div className="portfolio-shell">
       <PortfolioHeader />

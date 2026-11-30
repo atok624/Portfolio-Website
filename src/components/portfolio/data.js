@@ -1,6 +1,7 @@
 export const projects = [
   {
     slug: 'studybuddy', title: 'StudyBuddy', type: 'Student productivity',
+    category: 'Independent',
     status: 'Live demo', statusTone: 'live', role: 'Independent project',
     image: '/assets/studybuddy.png', imageAlt: 'StudyBuddy dashboard with notes, reminders, expenses and a study planner',
     description: 'A unified student workspace for managing deadlines, study plans, notes and personal expenses.',
@@ -17,6 +18,7 @@ export const projects = [
   },
   {
     slug: 'purpool', title: 'Purpool', type: 'Real-time messaging',
+    category: 'Team',
     status: 'Source available', statusTone: 'source', role: 'Authentication & UI contributor · team of 6',
     image: '/assets/purpool.png', imageAlt: 'Purpool messaging interface with a conversation list and active chat',
     description: 'Live team conversations and media sharing, with authentication and state managed in real time.',
@@ -36,6 +38,7 @@ export const projects = [
   },
   {
     slug: 'book-my-room', title: 'Book My Room', type: 'Room reservations',
+    category: 'Team',
     status: 'Live demo', statusTone: 'live', role: 'Reservations & testing contributor · team of 3',
     image: '/assets/book-my-room.png', imageAlt: 'Book My Room interface with room navigation and account sign-in',
     description: 'A React and Rails application for browsing rooms and managing reservations with a tested frontend.',

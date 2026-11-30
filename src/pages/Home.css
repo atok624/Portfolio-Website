@@ -82,6 +82,10 @@ p+p { margin-top:16px; }
 .hero-visual figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding-top:14px; color:var(--muted); font-size:12px; }
 .work-section,.about-section,.testimonial-section { padding-block:88px; border-top:1px solid var(--line); }
 .section-heading { margin-bottom:36px; }
+.project-filters { display:flex; flex-wrap:wrap; gap:8px; margin:-12px 0 24px; }
+.project-filters button { min-height:44px; padding:8px 14px; border:1px solid var(--line); border-radius:5px; background:transparent; color:var(--muted); font-size:13px; font-weight:600; }
+.project-filters button:hover { border-color:var(--green); color:var(--green); }
+.project-filters button.is-active { border-color:var(--green); background:var(--green); color:var(--button-ink); }
 .split-heading { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr); gap:64px; align-items:end; }
 .split-heading>p { max-width:350px; color:var(--copy); font-size:16px; line-height:1.8; }
 .project-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
