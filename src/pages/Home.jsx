@@ -13,8 +13,8 @@ import './Home.css';
 const Home = () => {
   useEffect(() => {
     setPageMetadata({
-      title: 'Nicholas Amissah — Full-stack Developer & AI/ML Student',
-      description: 'Nicholas Amissah, full-stack developer in Ghana building React and Rails applications. AI/ML master\'s student at the University of Ghana. Open to roles and collaborations.',
+      title: 'Nicholas Kwamena Amissah | Full-stack Developer & AI/ML Student',
+      description: 'Nicholas Kwamena Amissah (Nicholas Amissah) is an Accra-based full-stack developer building React and Rails apps and an MSc AI/ML student at the University of Ghana.',
       path: '/',
     });
   }, []);

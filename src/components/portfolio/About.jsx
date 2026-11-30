@@ -23,7 +23,7 @@ const About = () => {
         <h2 id="about-title">Interfaces, APIs.<br />And the work between.</h2>
       </div>
       <div className="about-story">
-        <p>I work across React interfaces, Rails APIs and databases. Remote team projects and volunteer mentoring have also given me practice in code reviews, pair programming and explaining technical decisions.</p>
+        <p>I’m Nicholas Kwamena Amissah, also known as Nicholas Amissah. I work across React interfaces, Rails APIs and databases. Remote team projects and volunteer mentoring have also given me practice in code reviews, pair programming and explaining technical decisions.</p>
         <p>My background combines an IT degree from the University of Ghana, full-stack training at Microverse, web development at Generation Ghana and cloud foundations through AWS re/Start.</p>
         <a className="text-link" href="/assets/Nicholas_Amissah_CV.pdf" target="_blank" rel="noreferrer">Read my résumé <FiArrowUpRight aria-hidden="true" /><span className="sr-only"> (PDF, opens in a new tab)</span></a>
       </div>
